@@ -1,0 +1,8 @@
+# Prettier also skips everything in .gitignore.
+
+# Written by drizzle-kit, which would undo the formatting
+drizzle/
+
+# Vendored: skills-lock.json records a hash of each skill
+.agents/skills/
+.claude/skills
