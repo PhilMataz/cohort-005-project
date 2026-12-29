@@ -6,3 +6,6 @@ drizzle/
 # Vendored: skills-lock.json records a hash of each skill
 .agents/skills/
 .claude/skills
+
+# Written by npm
+package-lock.json

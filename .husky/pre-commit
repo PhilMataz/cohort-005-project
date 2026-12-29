@@ -1,0 +1,2 @@
+npm run --silent check:file-size
+npm run check

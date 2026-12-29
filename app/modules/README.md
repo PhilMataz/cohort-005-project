@@ -19,7 +19,7 @@ Copy `example/` to start a new module.
 
 ## The rules
 
-Enforced by dependency-cruiser (`.dependency-cruiser.cjs`). Run `npm run lint:boundaries`, or `npm run check` for typecheck + boundaries + tests.
+Enforced by dependency-cruiser (`.dependency-cruiser.cjs`). Run `npm run lint:boundaries`, or `npm run check` for formatting + typecheck + boundaries + tests.
 
 1. **Entry-point boundary.** Code outside a module (routes, `app/lib`, other modules) imports only that module's root files, never anything in its subfolders.
 2. **Intra-module freedom.** A module's own files import each other freely.
